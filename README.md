@@ -83,9 +83,6 @@ The following checks were performed before analysis:
 Final Dataset: The merged dataset contains 10,000 customer records and 13 columns, combining demographic, financial, and account-related information.
 
 # Executive Summary
-Overview of Findings
-
-# Executive Summary
 
 Overview of Findings
 
