@@ -53,6 +53,8 @@ Table 1: customer_info
 
 Total Records: 10,000
 
+Total Columns: 8
+
 Table 2: account_info
 
 Total Records: 10,000
@@ -139,7 +141,7 @@ Category 4: Customer Retention Opportunities
 
 ● Strengthen Customer Engagement: Target inactive customers through focused engagement initiatives.
 
-● Improve Product Retention: Address the 36.70% churn rate among single-product customers through personalized offers.
+● Improve Product Retention: Address the 36.70% churn rate among single product customers through personalized offers.
 
 ● Focus on Key Age Groups: Prioritize retention efforts for customers aged 31-40, who recorded the highest churn rate.
 
